@@ -458,6 +458,32 @@ Derivation of child DNA is described in proposal 6.1. This specification defines
 | Groove | 19 | Structural |
 | Seeds | 6–9, 20–31 | Seed (derived from the remix seed, not inherited) |
 
+### Seedsong Remix v1
+
+Sort the two distinct parent Spore IDs by ascending unsigned byte order. A and B
+refer to those parents. The first input is fixed before deriving the child.
+Encode its OutPoint as the 32 transaction hash bytes in displayed hex order
+followed by its unsigned 32-bit output index in little-endian order.
+
+Use CKB BLAKE2b (32-byte digest, personalization `ckb-default-hash`).
+Hash the concatenation of A's 32 DNA bytes, B's 32 DNA bytes and the serialized
+OutPoint to obtain the 32-byte seed. Initially copy the seed into the child.
+Hash the seed followed by ASCII `inherit` to obtain 32 choice bytes and hash
+the seed followed by ASCII `mutate` to obtain 32 mutation bytes.
+For each structural offset i (0–5 and 10–19 inclusive), copy parent A's byte
+when choice[i] bit 0 is clear, otherwise B's. If its high nibble is zero,
+overwrite that byte with mutation[i] (1/16 probability). All other offsets
+retain seed[i]. No text prefixes, separators or trailing NULs enter the hashes.
+
+Verify the creation transaction against committed previous outputs. It must
+consume two distinct Seedsong records, preserve neither parent type in outputs,
+and create exactly one Seedsong record with the expected DNA and Spore type ID.
+The wallet approves both inputs. Different wallet addresses can hold its records.
+Verification establishes the transaction structure and signatures, not the
+identity of a human owner. Missing historical proofs leave verification pending.
+
+[Reference implementation](reports/m4/remix.py) · [Test vectors](vectors/remix-v1.json)
+
 ## 15. Versioning rules
 
 This document defines `seedsong-music/2`; the SNG1 container magic stays unchanged and header byte 4 is 2. Any subsequent change affecting Section 11 must increment the music version again and use a new decoder Cell. Legacy v1 output remains available through `MusicVersion::V1`, CLI `--music-version 1`, and JS `musicVersion: 1`. Previously minted records always use the decoder referenced by their Cluster and are not changed by upgrades.

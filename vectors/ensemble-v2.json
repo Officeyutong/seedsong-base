@@ -1,0 +1,19 @@
+{
+  "options": {
+    "dna": "5fd7b23f4e2b571e8a556be689153374f3cdecf64cf551ded800f165dfcd934f",
+    "musicVersion": 2,
+    "participants": {
+      "melody": "0f283f72ebdc5047093ac0558ee0c9ac6c1e1ec047a84b5b78c33de03791b62c",
+      "bass": "2dd92d9ddadba3e5b07e498209c90e14bd3aca74808b3cf27475d501f8658a59",
+      "pad": "f6790b0b6d120ab156aa79289f4ab7f70eb39cfab70b0a52f44939d83afadbab"
+    }
+  },
+  "sources": [
+    "0f283f72ebdc5047093ac0558ee0c9ac6c1e1ec047a84b5b78c33de03791b62c",
+    "2dd92d9ddadba3e5b07e498209c90e14bd3aca74808b3cf27475d501f8658a59",
+    "f6790b0b6d120ab156aa79289f4ab7f70eb39cfab70b0a52f44939d83afadbab",
+    "5fd7b23f4e2b571e8a556be689153374f3cdecf64cf551ded800f165dfcd934f"
+  ],
+  "sng1Sha256": "7d9ced8b54e9692e3daac583286b23a082e5f1082ac44e400208bfe003fc9832",
+  "eventCount": 209
+}

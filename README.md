@@ -290,3 +290,7 @@ The shared v1 draft generation resolves these edge cases before v2 refinement:
 - The human stream assigns melody velocities before hi-hat velocities. An ensemble drum part first computes its own DNA's melody note count in the conductor's context to preserve that stream position, but emits only drum events.
 - For the final C in ABAC, generate its original fourth bar, restore the history at the end of the third bar, then regenerate the ending with the vary stream.
 - The density offset for phrases B/C is `min(1, DNA_offset + 1)`.
+
+The [M4 gameplay report](reports/m4/README.md) includes a four-part ensemble
+audio comparison, fixed event and remix vectors, and instructions for the
+community listening session.
