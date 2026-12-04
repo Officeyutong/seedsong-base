@@ -31,7 +31,8 @@ jobs:
       - name: Install JavaScript build dependencies
         run: npm install
       - name: Compare native decoder with official implementations
-        run: cargo test --locked -p seedsong-core dob_official_tests::
+        run: |
+          cargo test --locked -p seedsong-core dob_official_tests::
       - name: Compare actual WASM output with official implementations
         shell: bash
         run: |
