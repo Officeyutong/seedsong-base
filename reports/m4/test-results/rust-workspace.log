@@ -1,0 +1,54 @@
+   Compiling serde v1.0.229
+   Compiling spore-dob-0 v0.1.0 (https://github.com/sporeprotocol/spore-dob-0?rev=a592680c9a507a014ebf505075cbef0b21382799#a592680c)
+   Compiling spore-dob-1 v0.1.0 (https://github.com/sporeprotocol/spore-dob-1?rev=43ad12a24bdee2df9288d772097f6e0ab2fc22fb#43ad12a2)
+   Compiling seedsong-core v0.2.0 (/root/seedsong-base/crates/seedsong-core)
+   Compiling seedsong-native v0.2.0 (/root/seedsong-base/crates/seedsong-native)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.61s
+     Running unittests src/lib.rs (target/debug/deps/seedsong_core-d1c128957a5ede13)
+
+running 6 tests
+test dna::tests::parse_roundtrip_and_reject_invalid ... ok
+test dob::tests::dob1_templates_grouping_hidden_traits_and_skip_semantics ... ok
+test dob::tests::dob0_little_endian_clamping_utf8_and_ranges ... ok
+test rng::tests::published_xorshift_vector ... ok
+test dob_official_tests::official_dob_semantic_vectors ... ok
+test dob_official_tests::official_dob_collection_corpus_and_byte_boundaries ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.87s
+
+     Running tests/audio.rs (target/debug/deps/audio-766cac55b5ccd803)
+
+running 2 tests
+test loop_has_exactly_sixteen_bars_and_keeps_wrapped_tails ... ok
+test finite_normalized_and_independent_of_thread_count ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.39s
+
+     Running tests/core.rs (target/debug/deps/core-9732c3fa5f13935c)
+
+running 10 tests
+test backend::wav_encoding_needs_no_filesystem ... ok
+test music::legacy_repeated_phrase_pitch_and_rhythm_are_copied ... ok
+test music::spec_parameter_example_and_harmony ... ok
+test backend::invalid_render_options_are_rejected ... ok
+test backend::generic_backend_receives_decoded_song_and_options ... ok
+test music::ensemble_uses_conductor_context_and_preserves_its_role ... ok
+test music::regression_vectors ... ok
+test music::v2_regression_vectors ... ok
+test music::integer_decoder_invariants_across_modes_and_patterns ... ok
+test music::refined_melodies_meet_quality_targets_without_changing_rhythm ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 25.59s
+
+     Running unittests src/main.rs (target/debug/deps/seedsong_base-341f6a424401ad4b)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests seedsong_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

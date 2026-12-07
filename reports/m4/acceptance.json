@@ -1,0 +1,72 @@
+{
+  "schema": "seedsong-m4-acceptance/1",
+  "recordedAt": "2026-12-07",
+  "provenance": "Maintainer acceptance statements and screenshots supplied in this conversation. No browser storage was accessed.",
+  "features": {
+    "melt": "maintainer_accepted",
+    "remix": "maintainer_accepted",
+    "lineage": "maintainer_accepted",
+    "ensemble": "maintainer_accepted"
+  },
+  "melt": {
+    "txHash": "0x3bfc804e5e37c16bc4a9e9847329a16576a268a9bd2a359448da7174e9dd66da",
+    "status": "committed_in_maintainer_screenshot",
+    "capacityReturned": "Not independently recorded"
+  },
+  "remix": {
+    "txHash": "0xc1877a47d591b2d54e785516b0d4fff1b38df02da9a625f53675e34b1eb6b73f",
+    "status": "committed_in_maintainer_screenshot",
+    "childOutPoint": "0xc1877a47d591b2d54e785516b0d4fff1b38df02da9a625f53675e34b1eb6b73f:1"
+  },
+  "lineage": {
+    "positive": {
+      "outPoint": "0xc1877a47d591b2d54e785516b0d4fff1b38df02da9a625f53675e34b1eb6b73f:1",
+      "result": "Valid remix/1 in maintainer screenshot",
+      "parentIds": "Visible in the supplied screenshot, but exact machine-readable IDs are pending signed receipt export. Do not transcribe shortened screenshot text as full IDs."
+    },
+    "negative": {
+      "fixture": "ordinary Seedsong mint, missing second burned parent",
+      "automatedTest": "test/remix.test.ts",
+      "manualAcceptance": "Maintainer stated Lineage acceptance completed; exact manually used negative OutPoint was not supplied."
+    }
+  },
+  "independentChainRead": {
+    "status": "unavailable",
+    "attempts": [
+      "https://testnet.ckb.dev/rpc",
+      "https://testnet.ckbapp.dev"
+    ],
+    "error": "HTTP 403 from both public read-only RPC endpoints, including retry without environment proxies. Explorer pages unavailable."
+  },
+  "tests": {
+    "nativeWorkspace": {
+      "passed": 18,
+      "failed": 0
+    },
+    "wasmEnsemble": {
+      "passes": 2,
+      "assertions": "sources, event count and SNG1 SHA-256 in two consecutive generations",
+      "failed": 0
+    },
+    "uiBeforeListening": {
+      "passed": 61,
+      "failed": 0
+    },
+    "jsWorkspace": {
+      "passed": 18,
+      "failed": 0,
+      "command": "npm run test:js"
+    },
+    "ui": {
+      "passed": 64,
+      "failed": 0,
+      "command": "npm test",
+      "includes": "remix derivation, valid/invalid lineage, listening persistence and Markdown escaping, all 100 music event and SVG digests"
+    },
+    "browser": {
+      "status": "not_run",
+      "reason": "Configured X11 display unavailable. Headed browser test added at test/browser/listening.spec.ts."
+    }
+  },
+  "lastUpdated": "2026-12-08"
+}

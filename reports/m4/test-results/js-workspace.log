@@ -1,0 +1,100 @@
+npm warn Unknown user config "home". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> test:js
+> npm test --workspace seedsong-js
+
+npm warn Unknown env config "home". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown user config "home". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> seedsong-js@0.2.0 test
+> npm run build && npm run typecheck && node --test test/*.test.mjs
+
+npm warn Unknown env config "home". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown user config "home". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> seedsong-js@0.2.0 build
+> webpack --mode=production && tsc --emitDeclarationOnly -p tsconfig.json
+
+🧐  Checking for wasm-pack...
+
+✅  wasm-pack is installed at /root/.cargo/bin/wasm-pack. 
+
+ℹ️  Compiling your crate in release mode...
+
+[INFO]: 🎯  Checking for the Wasm target...
+[INFO]: 🌀  Compiling to Wasm...
+    Finished `release` profile [optimized] target(s) in 0.79s
+[INFO]: ✨   Done in 1.19s
+[INFO]: 📦   Your wasm pkg is ready to publish at /root/seedsong-base/wasm/seedsong-js/pkg.
+[WARN]: ⚠️   There's a newer version of wasm-pack available, the new version is: 0.15.1, you are using: 0.15.0. To update, navigate to: https://wasm-bindgen.github.io/wasm-pack/installer/
+✅  Your crate has been correctly compiled
+
+assets by status 556 KiB [emitted]
+  asset index.js 541 KiB [emitted] [javascript module] [minimized] [big] (name: index) 2 related assets
+  asset loader.js 15.7 KiB [emitted] [javascript module] [minimized] (name: loader) 1 related asset
+assets by status 376 KiB [compared for emit]
+  asset decoder.wasm 375 KiB [compared for emit] [big]
+  asset decoder.json 309 bytes [compared for emit]
+runtime modules 1.11 KiB 6 modules
+orphan modules 51.2 KiB [orphan] 3 modules
+cacheable modules 621 KiB
+  modules by path ../../node_modules/ 63.3 KiB
+    ../../node_modules/arraybuffer-loader/lib/to-array-buffer.js 400 bytes [built] [code generated]
+    ../../node_modules/buffer/index.js 57 KiB [built] [code generated]
+    ../../node_modules/base64-js/index.js 3.84 KiB [built] [code generated]
+    ../../node_modules/ieee754/index.js 2.1 KiB [built] [code generated]
+  modules by path ./ 557 KiB
+    ./src/index.ts + 2 modules 27.3 KiB [built] [code generated]
+    ./src/loader.ts + 2 modules 29.3 KiB [built] [code generated]
+    ./pkg/seedsong_core_bg.wasm 501 KiB [built] [code generated]
+
+WARNING in asset size limit: The following asset(s) exceed the recommended size limit (244 KiB).
+This can impact web performance.
+Assets: 
+  index.js (541 KiB)
+    Largest modules: ./pkg/seedsong_core_bg.wasm (501 KiB), ../../node_modules/buffer/index.js (57 KiB), ./src/index.ts + 2 modules (27.3 KiB)
+  decoder.wasm (375 KiB)
+
+WARNING in entrypoint size limit: The following entrypoint(s) combined asset size exceeds the recommended limit (244 KiB). This can impact web performance.
+Entrypoints:
+  index (541 KiB)
+      index.js
+
+WARNING in webpack performance recommendations: 
+You can limit the size of your bundles by using import() or require.ensure to lazy load some parts of your application.
+For more info visit https://webpack.js.org/guides/code-splitting/
+
+webpack 5.112.0 compiled with 3 warnings in 5067 ms
+npm warn Unknown env config "home". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown user config "home". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> seedsong-js@0.2.0 typecheck
+> tsc --noEmit -p tsconfig.test.json
+
+✔ Rust DOB decoding consumes the real collection patterns and returns standard objects (11.957664ms)
+✔ DOB supports arbitrary DNA length, 64-bit native segments, typed ranges and hidden traits (2.921073ms)
+✔ generated music matches every existing native SNG1 vector for both versions (310.318243ms)
+✔ Cell bytes load without fetch; instances and the embedded default remain independent (805.523376ms)
+✔ WASM equals official DOB/0 + DOB/1 for 1,000 collection DNA and byte boundaries (5341.330468ms)
+ℹ Compared 1131 DNA and 1131 SVG covers byte-for-byte against pinned official decoders.
+✔ WASM official DOB semantics: little-endian segments, clamping, UTF-8, hidden traits and inclusive range endpoints (12.347289ms)
+✔ WASM official DOB semantics: duplicate names, missing traits, omitted fragments and nonconsecutive image groups (8.767013ms)
+✔ WASM official DOB semantics: empty pattern preserves DOB/0 output (6.350751ms)
+✔ WASM official DOB semantics: empty DOB/0 with literal SVG and precise attribute whitespace (6.687232ms)
+✔ music v2 repeats the published four-part ensemble event stream (17.839695ms)
+✔ the distributed JS file runs alone without external wasm assets or fetch (179.511251ms)
+✔ minimal public API and shared initialization (10.927461ms)
+✔ structured serde input and typed WAV result, no browser required (1689.851704ms)
+✔ hex and Uint8Array DNA produce the same sound and canonical metadata (1277.618481ms)
+✔ rejects ambiguous types, misspelled fields and invalid render values (2.87522ms)
+✔ music versions are explicit and legacy output remains available (526.544227ms)
+✔ ensemble role validation reaches Rust through serde (534.877687ms)
+✔ AudioBuffer method requires a browser context (0.272272ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5632.672407
